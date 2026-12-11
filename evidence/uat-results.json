@@ -1,0 +1,6906 @@
+{
+  "task": "3222-S4-UAT-009",
+  "mode": "mock_visual_uat",
+  "startedAt": "2026-12-11T04:59:45.985Z",
+  "completedAt": "2026-12-11T05:01:06.531Z",
+  "browser": "Chromium 160.0.8195.19",
+  "browserZoomMethod": "effective_css_viewport_equivalent",
+  "formula": "effective CSS viewport = rounded physical display resolution / zoom fraction",
+  "pages": [
+    "overview",
+    "companies",
+    "contacts",
+    "leads",
+    "opportunities",
+    "resources",
+    "events",
+    "sop",
+    "knowledge",
+    "permissions"
+  ],
+  "resolutions": [
+    [
+      1366,
+      768
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1440
+    ]
+  ],
+  "zoomPercent": [
+    90,
+    100,
+    125
+  ],
+  "expectedCases": 120,
+  "caseCount": 120,
+  "screenshotCount": 144,
+  "passCount": 120,
+  "failCount": 0,
+  "issueCount": 0,
+  "issues": [],
+  "pageErrors": [],
+  "cases": [
+    {
+      "pageId": "overview",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 742.421875,
+          "height": 218.90625,
+          "containerWidth": 742.421875,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 1124
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 644.703125,
+          "height": 190.09375,
+          "containerWidth": 644.703125,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 1109
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 541,
+          "height": 160,
+          "containerWidth": 541,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1168
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 795.140625,
+          "height": 234.453125,
+          "containerWidth": 795.140625,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 1138
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 692.28125,
+          "height": 204.125,
+          "containerWidth": 692.28125,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 1109
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 576.390625,
+          "height": 169.953125,
+          "containerWidth": 576.390625,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1269
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 1137.78125,
+          "height": 335.484375,
+          "containerWidth": 1137.78125,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1229
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 1000.84375,
+          "height": 295.109375,
+          "containerWidth": 1000.84375,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 1156
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 754,
+          "height": 222.328125,
+          "containerWidth": 754,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 1594.84375,
+          "height": 470.265625,
+          "containerWidth": 1594.84375,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 1412.28125,
+          "height": 416.4375,
+          "containerWidth": 1412.28125,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "overview",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1253
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": {
+          "width": 1083.140625,
+          "height": 319.375,
+          "containerWidth": 1083.140625,
+          "withinContainer": true
+        }
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/overview_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 920
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 920
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/companies_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 853
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 806
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 800
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 900
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 800
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 864
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/contacts_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 853
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 806
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 800
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 900
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 800
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 864
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/leads_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 853
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1192,
+          "scrollWidth": 1192,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            289,
+            289,
+            289,
+            289
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 768
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1040,
+          "scrollWidth": 1040,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            251,
+            251,
+            251,
+            251
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 720
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 943,
+          "scrollWidth": 943,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            226.75,
+            226.75,
+            226.75,
+            226.75
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1274,
+          "scrollWidth": 1274,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            309.5,
+            309.5,
+            309.5,
+            309.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 900
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1114,
+          "scrollWidth": 1114,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            269.5,
+            269.5,
+            269.5,
+            269.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 720
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1002,
+          "scrollWidth": 1002,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            241.5,
+            241.5,
+            241.5,
+            241.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1807,
+          "scrollWidth": 1807,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            442.75,
+            442.75,
+            442.75,
+            442.75
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1594,
+          "scrollWidth": 1594,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            389.5,
+            389.5,
+            389.5,
+            389.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 864
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1210,
+          "scrollWidth": 1210,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            293.5,
+            293.5,
+            293.5,
+            293.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 2518,
+          "scrollWidth": 2518,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            620.5,
+            620.5,
+            620.5,
+            620.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 2234,
+          "scrollWidth": 2234,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            549.5,
+            549.5,
+            549.5,
+            549.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": {
+          "clientWidth": 1722,
+          "scrollWidth": 1722,
+          "horizontalScrollAvailable": false,
+          "columnWidths": [
+            421.5,
+            421.5,
+            421.5,
+            421.5
+          ]
+        },
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/opportunities_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 944
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 974
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 1107
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 944
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 1107
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 944
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/resources_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 853
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1366x768_z90.png",
+      "modalScreenshot": "evidence/screenshots/events_1366x768_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 768
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1366x768_z100.png",
+      "modalScreenshot": "evidence/screenshots/events_1366x768_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 718
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1366x768_z125.png",
+      "modalScreenshot": "evidence/screenshots/events_1366x768_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1440x900_z90.png",
+      "modalScreenshot": "evidence/screenshots/events_1440x900_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 900
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1440x900_z100.png",
+      "modalScreenshot": "evidence/screenshots/events_1440x900_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 720
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1440x900_z125.png",
+      "modalScreenshot": "evidence/screenshots/events_1440x900_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1920x1080_z90.png",
+      "modalScreenshot": "evidence/screenshots/events_1920x1080_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1920x1080_z100.png",
+      "modalScreenshot": "evidence/screenshots/events_1920x1080_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 864
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_1920x1080_z125.png",
+      "modalScreenshot": "evidence/screenshots/events_1920x1080_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_2560x1440_z90.png",
+      "modalScreenshot": "evidence/screenshots/events_2560x1440_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_2560x1440_z100.png",
+      "modalScreenshot": "evidence/screenshots/events_2560x1440_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 0,
+        "tables": [],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/events_2560x1440_z125.png",
+      "modalScreenshot": "evidence/screenshots/events_2560x1440_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 920
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 920
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 926
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/sop_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 853
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 958,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1366x768_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 768
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 806,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1366x768_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 668
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 709,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1366x768_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1040,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1440x900_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 900
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 880,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1440x900_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 720
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 768,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1440x900_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1573,
+            "scrollWidth": 1573,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1920x1080_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1360,
+            "scrollWidth": 1360,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1920x1080_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 864
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 976,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_1920x1080_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2284,
+            "scrollWidth": 2284,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_2560x1440_z90.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2000,
+            "scrollWidth": 2000,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_2560x1440_z100.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1488,
+            "scrollWidth": 1488,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/knowledge_2560x1440_z125.png",
+      "modalScreenshot": null,
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1366x768",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1518x853",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1518,
+          "height": 853
+        },
+        "document": {
+          "clientWidth": 1518,
+          "scrollWidth": 1518,
+          "scrollHeight": 917
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1190,
+            "scrollWidth": 1190,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 499,
+        "y": 142.5,
+        "right": 1019,
+        "bottom": 710.5,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1366x768_z90.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1366x768_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1366x768",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1366x768",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "document": {
+          "clientWidth": 1366,
+          "scrollWidth": 1366,
+          "scrollHeight": 917
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1038,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 423,
+        "y": 100,
+        "right": 943,
+        "bottom": 668,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1366x768_z100.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1366x768_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1093,
+          "height": 614
+        },
+        "document": {
+          "clientWidth": 1093,
+          "scrollWidth": 1093,
+          "scrollHeight": 911
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 941,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 372,
+        "withinViewport": true,
+        "internalScroll": true
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1366x768_z125.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1366x768_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1440x900",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "1600x1000",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "document": {
+          "clientWidth": 1600,
+          "scrollWidth": 1600,
+          "scrollHeight": 1000
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1272,
+            "scrollWidth": 1272,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 540,
+        "y": 216,
+        "right": 1060,
+        "bottom": 784,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1440x900_z90.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1440x900_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1440x900",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1440x900",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "document": {
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 917
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1112,
+            "scrollWidth": 1112,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 460,
+        "y": 166,
+        "right": 980,
+        "bottom": 734,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1440x900_z100.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1440x900_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1440x900",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1152x720",
+      "sidebarWidthBefore": 76,
+      "sidebarWidthAfterToggle": 236,
+      "sidebarWidthRestored": 76,
+      "layout": {
+        "viewport": {
+          "width": 1152,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 1152,
+          "scrollWidth": 1152,
+          "scrollHeight": 911
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 76,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1000,
+            "scrollWidth": 1040,
+            "overflowX": "auto",
+            "needsHorizontalScroll": true
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 316,
+        "y": 76,
+        "right": 836,
+        "bottom": 644,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1440x900_z125.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1440x900_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2133x1200",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2133,
+          "height": 1200
+        },
+        "document": {
+          "clientWidth": 2133,
+          "scrollWidth": 2133,
+          "scrollHeight": 1200
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1805,
+            "scrollWidth": 1805,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 806.5,
+        "y": 316,
+        "right": 1326.5,
+        "bottom": 884,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1920x1080_z90.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1920x1080_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "1920x1080",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "document": {
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1592,
+            "scrollWidth": 1592,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 700,
+        "y": 256,
+        "right": 1220,
+        "bottom": 824,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1920x1080_z100.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1920x1080_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1920x1080",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1536x864",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 1536,
+          "height": 864
+        },
+        "document": {
+          "clientWidth": 1536,
+          "scrollWidth": 1536,
+          "scrollHeight": 917
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1208,
+            "scrollWidth": 1208,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 508,
+        "y": 148,
+        "right": 1028,
+        "bottom": 716,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_1920x1080_z125.png",
+      "modalScreenshot": "evidence/screenshots/permissions_1920x1080_z125_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 90,
+      "effectiveCssViewport": "2844x1600",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2844,
+          "height": 1600
+        },
+        "document": {
+          "clientWidth": 2844,
+          "scrollWidth": 2844,
+          "scrollHeight": 1600
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2516,
+            "scrollWidth": 2516,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1162,
+        "y": 516,
+        "right": 1682,
+        "bottom": 1084,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_2560x1440_z90.png",
+      "modalScreenshot": "evidence/screenshots/permissions_2560x1440_z90_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 100,
+      "effectiveCssViewport": "2560x1440",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "document": {
+          "clientWidth": 2560,
+          "scrollWidth": 2560,
+          "scrollHeight": 1440
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 2232,
+            "scrollWidth": 2232,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 1020,
+        "y": 436,
+        "right": 1540,
+        "bottom": 1004,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_2560x1440_z100.png",
+      "modalScreenshot": "evidence/screenshots/permissions_2560x1440_z100_modal.png",
+      "result": "pass"
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "2560x1440",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "2048x1152",
+      "sidebarWidthBefore": 236,
+      "sidebarWidthAfterToggle": 76,
+      "sidebarWidthRestored": 236,
+      "layout": {
+        "viewport": {
+          "width": 2048,
+          "height": 1152
+        },
+        "document": {
+          "clientWidth": 2048,
+          "scrollWidth": 2048,
+          "scrollHeight": 1152
+        },
+        "pageHorizontalOverflow": false,
+        "sidebarWidth": 236,
+        "tableCount": 1,
+        "tables": [
+          {
+            "clientWidth": 1720,
+            "scrollWidth": 1720,
+            "overflowX": "auto",
+            "needsHorizontalScroll": false
+          }
+        ],
+        "board": null,
+        "chart": null
+      },
+      "modal": {
+        "x": 764,
+        "y": 292,
+        "right": 1284,
+        "bottom": 860,
+        "width": 520,
+        "height": 568,
+        "bodyScrollHeight": 437,
+        "bodyClientHeight": 437,
+        "withinViewport": true,
+        "internalScroll": false
+      },
+      "checks": {
+        "pageOverflow": true,
+        "tableScrollContained": true,
+        "sidebarToggle": true,
+        "boardColumns": true,
+        "chartResponsive": true,
+        "modalWithinViewport": true
+      },
+      "failedChecks": [],
+      "screenshot": "evidence/screenshots/permissions_2560x1440_z125.png",
+      "modalScreenshot": "evidence/screenshots/permissions_2560x1440_z125_modal.png",
+      "result": "pass"
+    }
+  ]
+}

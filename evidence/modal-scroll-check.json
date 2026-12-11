@@ -1,0 +1,286 @@
+{
+  "task": "3222-S4-UAT-009",
+  "purpose": "1093x614 modal body scroll operability check",
+  "checkedAt": "2026-12-11T05:31:35.839Z",
+  "browser": "Chromium 160.0.8195.19",
+  "viewport": "1093x614",
+  "displayResolution": "1366x768",
+  "zoomPercent": 125,
+  "method": "Set .modal-body.scrollTop to scrollHeight, then read scrollTop before/after; screenshot before/after.",
+  "caseCount": 10,
+  "allScrollable": true,
+  "allWithinViewport": true,
+  "pageErrors": [],
+  "cases": [
+    {
+      "pageId": "overview",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/overview_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/overview_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "companies",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/companies_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/companies_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "contacts",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/contacts_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/contacts_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "leads",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/leads_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/leads_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "opportunities",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/opportunities_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/opportunities_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "resources",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/resources_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/resources_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "events",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/events_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/events_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "sop",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/sop_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/sop_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "knowledge",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/knowledge_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/knowledge_1093x614_modal_scrolled.png"
+      }
+    },
+    {
+      "pageId": "permissions",
+      "displayResolution": "1366x768",
+      "zoomPercent": 125,
+      "effectiveCssViewport": "1093x614",
+      "dialog": {
+        "x": 286.5,
+        "y": 55.265625,
+        "right": 806.5,
+        "bottom": 558.734375,
+        "width": 520,
+        "height": 503.46875,
+        "withinViewport": true
+      },
+      "body": {
+        "scrollHeight": 437,
+        "clientHeight": 372,
+        "maxScroll": 65,
+        "scrollTopBefore": 0,
+        "scrollTopAfter": 65,
+        "scrollable": true
+      },
+      "screenshots": {
+        "before": "evidence/modal-scroll/permissions_1093x614_modal_before.png",
+        "after": "evidence/modal-scroll/permissions_1093x614_modal_scrolled.png"
+      }
+    }
+  ]
+}
