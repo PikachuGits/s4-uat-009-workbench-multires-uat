@@ -1,285 +1,370 @@
 {
   "task": "3222-S4-UAT-009",
-  "purpose": "1093x614 modal body scroll operability check",
-  "checkedAt": "2026-12-11T05:31:35.839Z",
+  "purpose": "1366x768 @ 125% (CSS viewport 1093x544) TDesign Dialog viewport bound and body scroll check",
+  "checkedAt": "2026-12-18T01:41:56.509Z",
   "browser": "Chromium 160.0.8195.19",
-  "viewport": "1093x614",
+  "viewport": "1093x544",
+  "deviceScaleFactor": 1.25,
   "displayResolution": "1366x768",
   "zoomPercent": 125,
-  "method": "Set .modal-body.scrollTop to scrollHeight, then read scrollTop before/after; screenshot before/after.",
+  "browserChromeInsetPx": 88,
+  "method": "Set .t-dialog__body.scrollTop to scrollHeight, then read scrollTop before/after; screenshot before/after. Dialog rect compared against CSS viewport.",
   "caseCount": 10,
-  "allScrollable": true,
-  "allWithinViewport": true,
+  "allWithinViewport": false,
+  "allScrollable": false,
+  "issueCount": 10,
+  "issues": [
+    {
+      "pageId": "overview",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "companies",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "contacts",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "leads",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "opportunities",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "resources",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "events",
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "sop",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "knowledge",
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    },
+    {
+      "pageId": "permissions",
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+    }
+  ],
   "pageErrors": [],
   "cases": [
     {
       "pageId": "overview",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/overview_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/overview_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/overview_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/overview_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "companies",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/companies_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/companies_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/companies_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/companies_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "contacts",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/contacts_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/contacts_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/contacts_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/contacts_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "leads",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/leads_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/leads_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/leads_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/leads_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "opportunities",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/opportunities_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/opportunities_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/opportunities_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/opportunities_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "resources",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/resources_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/resources_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/resources_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/resources_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "events",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 906.796875,
+        "width": 480,
+        "height": 798,
+        "withinViewport": false,
+        "overflowBottomPx": 363
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 660,
+        "clientHeight": 660,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/events_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/events_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/events_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/events_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "sop",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/sop_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/sop_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/sop_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/sop_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "knowledge",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 636.796875,
+        "width": 480,
+        "height": 528,
+        "withinViewport": false,
+        "overflowBottomPx": 93
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 390,
+        "clientHeight": 390,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/knowledge_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/knowledge_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/knowledge_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/knowledge_1093x544_modal_scrolled.png"
       }
     },
     {
       "pageId": "permissions",
       "displayResolution": "1366x768",
       "zoomPercent": 125,
-      "effectiveCssViewport": "1093x614",
+      "deviceScaleFactor": 1.25,
+      "effectiveCssViewport": "1093x544",
       "dialog": {
-        "x": 286.5,
-        "y": 55.265625,
-        "right": 806.5,
-        "bottom": 558.734375,
-        "width": 520,
-        "height": 503.46875,
-        "withinViewport": true
+        "x": 306.5,
+        "y": 108.796875,
+        "right": 786.5,
+        "bottom": 906.796875,
+        "width": 480,
+        "height": 798,
+        "withinViewport": false,
+        "overflowBottomPx": 363
       },
       "body": {
-        "scrollHeight": 437,
-        "clientHeight": 372,
-        "maxScroll": 65,
+        "scrollHeight": 660,
+        "clientHeight": 660,
+        "maxScroll": 0,
         "scrollTopBefore": 0,
-        "scrollTopAfter": 65,
-        "scrollable": true
+        "scrollTopAfter": 0,
+        "scrollable": false,
+        "overflowY": "auto"
       },
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
       "screenshots": {
-        "before": "evidence/modal-scroll/permissions_1093x614_modal_before.png",
-        "after": "evidence/modal-scroll/permissions_1093x614_modal_scrolled.png"
+        "before": "evidence/modal-scroll/permissions_1093x544_modal_before.png",
+        "after": "evidence/modal-scroll/permissions_1093x544_modal_scrolled.png"
       }
     }
   ]
