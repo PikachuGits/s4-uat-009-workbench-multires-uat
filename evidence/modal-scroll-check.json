@@ -1,58 +1,61 @@
 {
   "task": "3222-S4-UAT-009",
   "purpose": "1366x768 @ 125% (CSS viewport 1093x544) TDesign Dialog viewport bound and body scroll check",
-  "checkedAt": "2026-12-18T01:41:56.509Z",
+  "checkedAt": "2026-12-20T02:48:01.415Z",
   "browser": "Chromium 160.0.8195.19",
   "viewport": "1093x544",
   "deviceScaleFactor": 1.25,
   "displayResolution": "1366x768",
   "zoomPercent": 125,
   "browserChromeInsetPx": 88,
-  "method": "Set .t-dialog__body.scrollTop to scrollHeight, then read scrollTop before/after; screenshot before/after. Dialog rect compared against CSS viewport.",
+  "method": "Measure Dialog and body bounds, capture initial screenshot, wheel the outer dialog wrapper when Save is clipped, capture the scrolled state, click Save, and confirm the dialog closes.",
   "caseCount": 10,
   "allWithinViewport": false,
   "allScrollable": false,
+  "allSaveActionsOperable": true,
+  "initialSaveHiddenCount": 10,
+  "saveActionsPassed": 10,
   "issueCount": 10,
   "issues": [
     {
       "pageId": "overview",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "companies",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "contacts",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "leads",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "opportunities",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "resources",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "events",
-      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "sop",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "knowledge",
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     },
     {
       "pageId": "permissions",
-      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）"
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true"
     }
   ],
   "pageErrors": [],
@@ -82,7 +85,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/overview_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/overview_1093x544_modal_scrolled.png"
@@ -113,7 +121,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/companies_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/companies_1093x544_modal_scrolled.png"
@@ -144,7 +157,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/contacts_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/contacts_1093x544_modal_scrolled.png"
@@ -175,7 +193,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/leads_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/leads_1093x544_modal_scrolled.png"
@@ -206,7 +229,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/opportunities_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/opportunities_1093x544_modal_scrolled.png"
@@ -237,7 +265,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/resources_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/resources_1093x544_modal_scrolled.png"
@@ -268,7 +301,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/events_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/events_1093x544_modal_scrolled.png"
@@ -299,7 +337,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/sop_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/sop_1093x544_modal_scrolled.png"
@@ -330,7 +373,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 93px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/knowledge_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/knowledge_1093x544_modal_scrolled.png"
@@ -361,7 +409,12 @@
         "scrollable": false,
         "overflowY": "auto"
       },
-      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0（弹窗内部不可滚动）",
+      "modalSave": {
+        "initiallyVisible": false,
+        "reachableAfterOuterScroll": true,
+        "clickClosesDialog": true
+      },
+      "issue": "TDesign Dialog 底部超出可视区域 363px；body overflow-y=auto，maxScroll=0；保存按钮初始完整可见=false，滚动后可达=true，点击可关闭=true",
       "screenshots": {
         "before": "evidence/modal-scroll/permissions_1093x544_modal_before.png",
         "after": "evidence/modal-scroll/permissions_1093x544_modal_scrolled.png"

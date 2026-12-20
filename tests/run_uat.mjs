@@ -91,7 +91,28 @@ try {
           await page.evaluate(() => document.fonts.ready);
           await page.waitForTimeout(120);
 
-          const sidebarBefore = await page.locator("#sidebar").evaluate((el) => el.getBoundingClientRect().width);
+          const initialLayout = await page.evaluate(() => {
+            const sidebar = document.querySelector('[data-testid="sidebar"]');
+            const content = document.querySelector(".app-content");
+            const pageContent = document.querySelector("#pageContent");
+            if (!sidebar || !content || !pageContent) throw new Error("缺少侧栏或正文布局节点");
+            const side = sidebar.getBoundingClientRect();
+            const main = content.getBoundingClientRect();
+            const body = pageContent.getBoundingClientRect();
+            return {
+              sidebarWidth: side.width,
+              sidebarRight: side.right,
+              sidebarTop: side.top,
+              contentX: main.x,
+              contentTop: main.top,
+              contentWidth: main.width,
+              pageContentTop: body.top,
+              pageContentBottom: body.bottom,
+              firstScreenVisiblePx: Math.max(0, Math.min(body.bottom, innerHeight) - Math.max(body.top, 0)),
+              sideBySide: main.x >= side.right - 1 && Math.abs(main.top - side.top) <= 2,
+            };
+          });
+          const sidebarBefore = initialLayout.sidebarWidth;
           const chartBefore = await page.evaluate(() => {
             const wrap = document.querySelector('[data-testid="responsive-chart"]');
             const svg = wrap?.querySelector("svg");
@@ -104,7 +125,15 @@ try {
 
           await page.locator("#sidebarToggle").click();
           await page.waitForTimeout(320);
-          const sidebarToggled = await page.locator("#sidebar").evaluate((el) => el.getBoundingClientRect().width);
+          const collapsedLayout = await page.evaluate(() => {
+            const sidebar = document.querySelector('[data-testid="sidebar"]');
+            const content = document.querySelector(".app-content");
+            if (!sidebar || !content) throw new Error("缺少侧栏或正文布局节点");
+            const side = sidebar.getBoundingClientRect();
+            const main = content.getBoundingClientRect();
+            return { sidebarWidth: side.width, contentX: main.x, contentWidth: main.width, sideBySide: main.x >= side.right - 1 };
+          });
+          const sidebarToggled = collapsedLayout.sidebarWidth;
           const chartAfterCollapse = await page.evaluate(() => {
             const wrap = document.querySelector('[data-testid="responsive-chart"]');
             const svg = wrap?.querySelector("svg");
@@ -117,7 +146,8 @@ try {
           const collapsedOverflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
           await page.locator("#sidebarToggle").click();
           await page.waitForTimeout(320);
-          const sidebarRestored = await page.locator("#sidebar").evaluate((el) => el.getBoundingClientRect().width);
+          const sidebarRestored = await page.locator('[data-testid="sidebar"]').evaluate((el) => el.getBoundingClientRect().width);
+          const contentWidthRestored = await page.locator(".app-content").evaluate((el) => el.getBoundingClientRect().width);
 
           const layout = await page.evaluate(() => {
             const doc = document.documentElement;
@@ -151,7 +181,7 @@ try {
               viewport: { width: innerWidth, height: innerHeight, dpr: devicePixelRatio },
               document: { clientWidth: doc.clientWidth, scrollWidth: doc.scrollWidth, scrollHeight: doc.scrollHeight },
               pageHorizontalOverflow: doc.scrollWidth > innerWidth + 1,
-              sidebarWidth: document.querySelector("#sidebar").getBoundingClientRect().width,
+              sidebarWidth: document.querySelector('[data-testid="sidebar"]').getBoundingClientRect().width,
               tableCount: tables.length,
               tables,
               board: board
@@ -183,6 +213,14 @@ try {
           await page.locator("#createButton").click();
           await page.locator(".t-dialog").waitFor({ state: "visible" });
           await page.waitForTimeout(220);
+          const saveButton = page.getByRole("button", { name: "保存" });
+          const saveInitialBox = await saveButton.boundingBox();
+          const saveInitiallyVisible =
+            !!saveInitialBox &&
+            saveInitialBox.x >= 0 &&
+            saveInitialBox.y >= 0 &&
+            saveInitialBox.x + saveInitialBox.width <= cssWidth &&
+            saveInitialBox.y + saveInitialBox.height <= cssHeight;
           const modal = await page.locator(".t-dialog").evaluate((el) => {
             const r = el.getBoundingClientRect();
             const body = el.querySelector(".t-dialog__body");
@@ -208,9 +246,49 @@ try {
               bodyScrollable: body.scrollHeight > body.clientHeight + 1 ? after > before : null,
             };
           });
+          let modalScreenshotPath = null;
+          if (!modal.withinViewport || ["events", "permissions"].includes(pageId)) {
+            const modalShotName = `${safeName(pageId)}_${suffix}_modal.png`;
+            await page.screenshot({ path: path.join(screenshotDir, modalShotName), animations: "disabled" });
+            modalScreenshotPath = `evidence/screenshots/${modalShotName}`;
+          }
+
+          if (!saveInitiallyVisible) {
+            await page.mouse.move(Math.round(cssWidth / 2), Math.round(cssHeight / 2));
+            await page.mouse.wheel(0, 850);
+            await page.waitForTimeout(180);
+          }
+          const saveAfterScrollBox = await saveButton.boundingBox();
+          const saveReachableAfterScroll =
+            !!saveAfterScrollBox &&
+            saveAfterScrollBox.x >= 0 &&
+            saveAfterScrollBox.y >= 0 &&
+            saveAfterScrollBox.x + saveAfterScrollBox.width <= cssWidth &&
+            saveAfterScrollBox.y + saveAfterScrollBox.height <= cssHeight &&
+            (await saveButton.isEnabled());
+          let saveClickClosesDialog = false;
+          let modalAfterScrollScreenshot = null;
+          if (saveReachableAfterScroll) {
+            if (!saveInitiallyVisible) {
+              const afterScrollName = `${safeName(pageId)}_${suffix}_modal_after_scroll.png`;
+              await page.screenshot({ path: path.join(screenshotDir, afterScrollName), animations: "disabled" });
+              modalAfterScrollScreenshot = `evidence/screenshots/${afterScrollName}`;
+            }
+            await page.mouse.click(
+              saveAfterScrollBox.x + saveAfterScrollBox.width / 2,
+              saveAfterScrollBox.y + saveAfterScrollBox.height / 2,
+            );
+            await page.locator(".t-dialog").waitFor({ state: "hidden", timeout: 1500 }).catch(() => {});
+            saveClickClosesDialog = !(await page.locator(".t-dialog").isVisible());
+          }
 
           const checks = {
             pageOverflow: !layout.pageHorizontalOverflow && !collapsedOverflow,
+            firstScreenContentVisible: initialLayout.firstScreenVisiblePx > 0,
+            sidebarAndContentSideBySide: initialLayout.sideBySide && collapsedLayout.sideBySide,
+            contentWidthRespondsToCollapse:
+              collapsedLayout.contentWidth - initialLayout.contentWidth >= 100 &&
+              Math.abs(initialLayout.contentWidth - contentWidthRestored) < 2,
             tableScrollContained: layout.tables.every(
               (t) =>
                 ["auto", "scroll"].includes(t.overflowX) &&
@@ -226,19 +304,20 @@ try {
                 Math.abs(chartBefore.svgWidth - chartBefore.containerWidth) <= 1 &&
                 Math.abs(chartAfterCollapse.svgWidth - chartAfterCollapse.containerWidth) <= 1),
             modalWithinViewport: modal.withinViewport,
+            saveReachableAndOperable: saveReachableAfterScroll && saveClickClosesDialog,
           };
           const failedChecks = Object.entries(checks)
             .filter(([, passed]) => !passed)
             .map(([name]) => name);
 
-          const modalScreenshotRelevant = failedChecks.length > 0 || ["events", "permissions"].includes(pageId);
-          let modalScreenshotPath = null;
-          if (modalScreenshotRelevant) {
+          if (failedChecks.length && !modalScreenshotPath) {
             const modalShotName = `${safeName(pageId)}_${suffix}_modal.png`;
             await page.screenshot({ path: path.join(screenshotDir, modalShotName), animations: "disabled" });
             modalScreenshotPath = `evidence/screenshots/${modalShotName}`;
           }
-          await page.locator(".t-dialog__close").click();
+          if (!saveReachableAfterScroll) {
+            await page.locator(".t-dialog__close").click();
+          }
           await page.waitForTimeout(120);
 
           const row = {
@@ -251,9 +330,18 @@ try {
             sidebarWidthBefore: sidebarBefore,
             sidebarWidthAfterToggle: sidebarToggled,
             sidebarWidthRestored: sidebarRestored,
+            initialLayout,
+            collapsedLayout,
+            contentWidthRestored,
             chartAfterCollapse,
             layout,
             modal,
+            modalSave: {
+              initiallyVisible: saveInitiallyVisible,
+              reachableAfterOuterScroll: saveReachableAfterScroll,
+              clickClosesDialog: saveClickClosesDialog,
+              screenshotAfterScroll: modalAfterScrollScreenshot,
+            },
             checks,
             failedChecks,
             screenshot: `evidence/screenshots/${baseScreenshotName}`,
@@ -270,12 +358,20 @@ try {
               deviceScaleFactor,
               effectiveCssViewport: row.effectiveCssViewport,
               check,
-              priority: check === "pageOverflow" || check === "modalWithinViewport" ? "P1" : "P2",
+              priority:
+                check === "pageOverflow" ||
+                check === "firstScreenContentVisible" ||
+                check === "sidebarAndContentSideBySide" ||
+                check === "saveReachableAndOperable" ||
+                (check === "modalWithinViewport" && !saveReachableAfterScroll)
+                  ? "P1"
+                  : "P2",
               detail:
                 check === "modalWithinViewport"
-                  ? `TDesign Dialog 底部超出可视区域 ${modal.overflowBottomPx}px（bottom=${Math.round(modal.bottom)}，viewportHeight=${cssHeight}）；body scrollHeight=${modal.bodyScrollHeight}、clientHeight=${modal.bodyClientHeight}、overflowY=${modal.bodyOverflowY}，内部可滚动=${modal.bodyScrollable === true}`
+                  ? `TDesign Dialog 底部超出可视区域 ${modal.overflowBottomPx}px；保存按钮初始完整可见=${saveInitiallyVisible}，外层滚动后可见且启用=${saveReachableAfterScroll}，点击可关闭=${saveClickClosesDialog}；body scrollHeight=${modal.bodyScrollHeight}、clientHeight=${modal.bodyClientHeight}、overflowY=${modal.bodyOverflowY}，内部可滚动=${modal.bodyScrollable === true}`
                   : `检查 ${check} 未通过`,
               screenshot: check === "modalWithinViewport" ? modalScreenshotPath || row.screenshot : row.screenshot,
+              followUpScreenshot: check === "modalWithinViewport" ? modalAfterScrollScreenshot : null,
             });
           }
         } finally {
@@ -294,6 +390,9 @@ try {
     completedAt: new Date().toISOString(),
     browser: `Chromium ${browser.version()}`,
     browserZoomMethod: "device_scale_factor_with_browser_chrome_inset",
+    layoutChecks: ["firstScreenContentVisible", "sidebarAndContentSideBySide", "contentWidthRespondsToCollapse"],
+    modalSaveActionCheck:
+      "When Save is initially outside the viewport, wheel the outer dialog wrapper, confirm Save is visible and enabled, click it, and confirm the dialog closes.",
     browserChromeInsetPx: BROWSER_CHROME_INSET_PX,
     formula:
       "deviceScaleFactor = zoom/100; CSS viewport width = round(screenWidth / zoom); CSS viewport height = round((screenHeight - 88) / zoom)",

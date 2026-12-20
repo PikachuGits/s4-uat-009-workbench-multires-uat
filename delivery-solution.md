@@ -1,0 +1,23 @@
+# #3222 返修交付
+
+代码仓库：<https://github.com/PikachuGits/s4-uat-009-workbench-multires-uat>
+
+交付包含 React + TypeScript + TDesign 工作台样例、可复现 UAT 脚本、Excel 检查矩阵和问题截图包。侧栏为 `Layout` 的直接子元素；矩阵记录 10 个页面 × 4 种分辨率 × 3 种缩放共 120 个组合。
+
+## 验收结果
+
+- `npm run build`：TypeScript 编译及生产构建通过。
+- 任务 pytest：4/4 通过。
+- UAT：120 个组合唯一完整；正文首屏可见、侧栏与正文并排、折叠后正文增宽、保存操作均为 120/120 通过。
+- 弹窗越界：32 条，均标为 P2 易用性问题；保存按钮可通过外层滚动后操作，32/32 成功。1093×544 专项 10/10 成功。
+- 检查矩阵列出 32 条问题与截图链接；截图包完整包含 182 张 PNG。
+
+## 交付文件
+
+- `README.md`
+- `deliverables/S4-UAT-009-多分辨率检查矩阵.xlsx`
+- `deliverables/S4-UAT-009-问题截图包.zip`
+- `evidence/uat-results.json`
+- `evidence/modal-scroll-check.json`
+- `evidence/build-output.txt`
+- `evidence/pytest-output.txt`

@@ -209,8 +209,3 @@ body {
     width: 180px;
   }
 }
-.uat-sidebar-wrap {
-  min-height: calc(100vh - 60px);
-  overflow: hidden;
-  transition: width 0.2s ease, flex-basis 0.2s ease;
-}

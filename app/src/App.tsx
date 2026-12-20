@@ -71,28 +71,26 @@ export default function App() {
         </Button>
       </Layout.Header>
       <Layout className="app-body">
-        <div
-          className="uat-sidebar-wrap"
-          id="sidebar"
+        <Layout.Aside
+          width={collapsed ? "64px" : "232px"}
+          className="uat-sidebar"
           data-testid="sidebar"
-          style={{ width: collapsed ? 64 : 232, flex: `0 0 ${collapsed ? 64 : 232}px` }}
+          style={{ minHeight: "calc(100vh - 60px)", overflow: "hidden" }}
         >
-          <Layout.Aside className="uat-sidebar" style={{ width: "100%", height: "100%" }}>
-            <Menu
-              theme="dark"
-              value={pageId}
-              collapsed={collapsed}
-              onChange={(value) => setPageId(value as PageId)}
-              style={{ width: "100%", height: "100%" }}
-            >
-              {PAGE_IDS.map((id) => (
-                <Menu.MenuItem key={id} value={id}>
-                  {PAGE_NAMES[id]}
-                </Menu.MenuItem>
-              ))}
-            </Menu>
-          </Layout.Aside>
-        </div>
+          <Menu
+            theme="dark"
+            value={pageId}
+            collapsed={collapsed}
+            onChange={(value) => setPageId(value as PageId)}
+            style={{ width: "100%", height: "100%" }}
+          >
+            {PAGE_IDS.map((id) => (
+              <Menu.MenuItem key={id} value={id}>
+                {PAGE_NAMES[id]}
+              </Menu.MenuItem>
+            ))}
+          </Menu>
+        </Layout.Aside>
         <Layout.Content className="app-content">
           <div className="page-top">
             <div className="page-title-block">

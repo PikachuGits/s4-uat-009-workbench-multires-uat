@@ -7,4 +7,8 @@ playwright-report/
 test-results/
 node_modules/
 deliverables/.*.ref/
+!deliverables/.S4-UAT-009-多分辨率检查矩阵.ref/
+deliverables/.S4-UAT-009-多分辨率检查矩阵.ref/*
+!deliverables/.S4-UAT-009-多分辨率检查矩阵.ref/build.py
 deliverables/*.zip
+!deliverables/S4-UAT-009-问题截图包.zip
