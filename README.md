@@ -1,22 +1,24 @@
 # S4-UAT-009 工作台多分辨率与缩放检查（React + TypeScript + TDesign）
 
 > 仓库：https://github.com/PikachuGits/s4-uat-009-workbench-multires-uat
-> 交付基线：v2.0.0（返修版）；2026-12-20 本地复测产物已更新，尚未提交平台。
+> 交付基线：v3（2026-12-20 返修复测，代码提交 4d18c4f；2026-12-22 仅修订文档表述，代码与证据未变）。
 
 本仓库在 S2-WB（工作台前端框架）未接入时，按订单统一技术约定用 **React 18 + TypeScript + TDesign React 1.19.1** 真实组件搭建 10 个代表性工作台页面，数据全部为虚构 mock（`app/src/mock.ts`），不调用业务接口、不连接任何外部 SDK，不包含客户名称或真实个人/企业信息。页面、检查矩阵与文档由 AI 辅助生成。
 
-## 本次返修（v1 → v2）改动
+> 当前仓库的页面实现只有 `app/src/` 下的 React + TypeScript + TDesign 源码（`npm run build` 生成 `app/dist/`）；`app/index.html` 只是 Vite 挂载入口。仓库中不存在自建的原生 HTML/CSS/JS 测试页面，v1 版本的原生 Mock 已在 v2 删除。
 
-1. **被测页面改为订单约定的 React + TypeScript + TDesign 真实组件**：`app/src/` 下用 TDesign `Table`（含 `fixed` 左/右固定列）、`Layout` + `Menu`（折叠侧栏）、`Card`/`Row`/`Col`（看板与卡片网格）、`Dialog` + `Form`（弹窗表单）、`Tree`、`Tag`、`Statistic`、`Input`、`Select` 等组件搭 10 个页面；`npm run build` 产物在 `app/dist/`。原原生 HTML/CSS/JS Mock（旧 `index.html` 与 `tests/test_mock_contract.py`）已删除。图表因 TDesign 无内置图表组件，用 `ResizeObserver` 监听容器宽度的自适应 SVG 组件实现。
-2. **缩放改为与真实浏览器缩放等价的方式**：`deviceScaleFactor = 缩放百分比 / 100`（90%/100%/125% → 0.9 / 1 / 1.25）；CSS 视口宽 = `round(屏幕物理宽 ÷ 缩放)`，视口高 = `round((屏幕物理高 − 88) ÷ 缩放)`，其中 88px 为桌面 Chrome 标签栏 + 地址栏的约定扣除值。截图物理像素 = CSS 视口 × DPR（宽≈物理屏宽、高≈物理屏高−88）。
-3. 按原 120 个组合重跑并增加首屏布局及保存操作核验；32 个组合的 TDesign Dialog 底部超出视口，22 组保存按钮初始不完整可见，但滚动弹窗外层后 32/32 均可点击保存并关闭，故该易用性问题标为 P2；`.t-dialog__body` 仍无内部滚动（详见 `问题明细` 与 `问题建议`）。
+## 返修沿革（v1 → v2 → v3）
 
-## 2026-12-20 本地返修
+1. **v2 起被测 10 个页面改为订单约定的 React + TypeScript + TDesign 真实组件**：`app/src/` 下用 TDesign `Table`（含 `fixed` 左/右固定列）、`Layout` + `Menu`（折叠侧栏）、`Card`/`Row`/`Col`（看板与卡片网格）、`Dialog` + `Form`（弹窗表单）、`Tree`、`Tag`、`Statistic`、`Input`、`Select` 等组件搭 10 个页面；`npm run build` 产物在 `app/dist/`。图表因 TDesign 无内置图表组件，用 `ResizeObserver` 监听容器宽度的自适应 SVG 组件实现。
+2. **v2 起缩放改为与真实浏览器缩放等价的方式**：`deviceScaleFactor = 缩放百分比 / 100`（90%/100%/125% → 0.9 / 1 / 1.25）；CSS 视口宽 = `round(屏幕物理宽 ÷ 缩放)`，视口高 = `round((屏幕物理高 − 88) ÷ 缩放)`，其中 88px 为桌面 Chrome 标签栏 + 地址栏的约定扣除值。截图物理像素 = CSS 视口 × DPR（宽≈物理屏宽、高≈物理屏高−88）。
+3. **v3（2026-12-20）**：`Layout.Aside` 改为 `Layout` 的直接子元素，侧栏回到内容左侧；按原 120 个组合重跑并增加首屏布局及保存操作核验。结果 88/120 通过、32 条 TDesign Dialog 底部越界问题（P2，滚动外层后 32/32 保存成功）；`.t-dialog__body` 仍无内部滚动（详见 `问题明细` 与 `问题建议`）。
 
-- `Layout.Aside.width` 改用 TDesign 属性支持的字符串（`64px` / `232px`），侧栏由 `data-testid` 定位，避免不存在的 `id` 属性触发 TypeScript 错误；`Aside` 仍是 `Layout` 的直接子元素。
+## 2026-12-20 返修记录
+
+- `Layout.Aside.width` 改用 TDesign 属性支持的字符串（`64px` / `232px`），侧栏由 `data-testid` 定位，避免不存在的 `id` 属性触发 TypeScript 错误；`Aside` 是 `Layout` 的直接子元素。
 - `tests/run_uat.mjs` 增加正文首屏可见、侧栏并排和折叠后内容区宽度变化检查；逐组合检查弹窗保存按钮初始可见、外层滚动后可达/启用，以及点击后弹窗关闭。
 - 120 组合复测为 88 通过、32 个弹窗越界问题；32/32 保存动作成功。所有 32 条越界问题按 P2 易用性问题记录，22 条附滚动后截图。
-- 标准 `npm run build`（包括 `tsc --noEmit`）与任务内 pytest 均通过。该本地更新没有推送或提交到平台。
+- 标准 `npm run build`（包括 `tsc --noEmit`）与任务内 pytest 均通过。v3 已于 2026-12-20 提交平台（`latest_delivery_version=3`，代码提交 `4d18c4f`）。
 
 ## 交付物
 

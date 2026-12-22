@@ -1,8 +1,12 @@
-# #3222 返修交付
+# #3222 返修交付（v3）
 
-代码仓库：<https://github.com/PikachuGits/s4-uat-009-workbench-multires-uat>
+代码仓库：https://github.com/PikachuGits/s4-uat-009-workbench-multires-uat
 
-交付包含 React + TypeScript + TDesign 工作台样例、可复现 UAT 脚本、Excel 检查矩阵和问题截图包。侧栏为 `Layout` 的直接子元素；矩阵记录 10 个页面 × 4 种分辨率 × 3 种缩放共 120 个组合。
+交付包含 React 18 + TypeScript 5.6 + TDesign React 1.19.1 真实组件搭建的 10 个代表性工作台页面（`app/src/`，构建产物 `app/dist/`，数据为 `app/src/mock.ts` 虚构 mock）、可复现 UAT 脚本、Excel 检查矩阵和问题截图包。侧栏为 `Layout` 的直接子元素；矩阵记录 10 个页面 × 4 种分辨率 × 3 种缩放共 120 个组合。
+
+## 缩放口径
+
+`deviceScaleFactor = 缩放百分比 / 100`（90%/100%/125% → 0.9 / 1 / 1.25）；CSS 视口宽 = `round(屏幕物理宽 ÷ 缩放)`，视口高 = `round((屏幕物理高 − 88) ÷ 缩放)`；88px 为浏览器标签栏 + 地址栏扣除值。
 
 ## 验收结果
 
